@@ -7,7 +7,7 @@ export default function Perfiles() {
 
   return (
     <section className="text-center">
-      <h2 className="text-3xl font-bold mb-4">Nuestro Equipo</h2>
+      <h2 className="text-3xl font-bold mb-4">Equipo</h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {perfiles.map((p, i) => (
          <div

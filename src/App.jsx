@@ -19,7 +19,7 @@ function Servicios({ goBack }) {
   return (
     <section style={{ textAlign: "center", padding: "20px" }}>
       <h2 style={{ fontSize: "26px", fontWeight: "bold", marginBottom: "16px" }}>
-        Nuestros Servicios
+         Servicios
       </h2>
       <p style={{ marginBottom: "20px", fontSize: "16px" }}>
         Ofrecemos limpieza de hogares, oficinas, organización de espacios y
